@@ -116,14 +116,14 @@ I am building my foundation in Information Technology while exploring the space 
   <sub>Designed with calm colors, curiosity, and a little bit of ✨</sub>
 </div>
 
-## ◇ Languages I Use
+## ◇ Languages & Technologies I Use
 
-I can work with the following languages and use them to build and style interactive projects:
+I can work with the following languages and technologies to build, style, and develop interactive projects:
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python&perline=4&theme=light" alt="HTML5, CSS3, JavaScript, and Python icons" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,flutter,php&perline=7&theme=light" alt="HTML5, CSS3, JavaScript, Python, C++, Flutter, and PHP icons" />
 </div>
 
 <div align="center">
-  <sub>HTML5&nbsp;&nbsp;•&nbsp;&nbsp;CSS3&nbsp;&nbsp;•&nbsp;&nbsp;JavaScript&nbsp;&nbsp;•&nbsp;&nbsp;Python</sub>
+  <sub>HTML5&nbsp;&nbsp;•&nbsp;&nbsp;CSS3&nbsp;&nbsp;•&nbsp;&nbsp;JavaScript&nbsp;&nbsp;•&nbsp;&nbsp;Python&nbsp;&nbsp;•&nbsp;&nbsp;C++&nbsp;&nbsp;•&nbsp;&nbsp;Flutter&nbsp;&nbsp;•&nbsp;&nbsp;PHP</sub>
 </div>
