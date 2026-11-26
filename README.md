@@ -83,8 +83,6 @@ An educational web application that turns physics concepts into interactive lear
   <img src="https://img.shields.io/badge/Responsive%20Design-d5eee7?style=flat-square&logo=responsive&logoColor=26735a" alt="Responsive design" />
 </div>
 
-<p align="center"><i>Git is not included in my current toolkit yet — it is on my learning list.</i></p>
-
 ## ☁ My Direction
 
 I am building my foundation in Information Technology while exploring the space between **useful technology and thoughtful design**. My next steps are to deepen my web development skills and create practical mobile applications.
