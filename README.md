@@ -115,3 +115,14 @@ I am building my foundation in Information Technology while exploring the space 
 <div align="center">
   <sub>Designed with calm colors, curiosity, and a little bit of ✨</sub>
 </div>
+
+## ◇ Languages I Use
+
+I can work with the following languages and use them to build and style interactive projects:
+
+<div align="center">
+  <img src="https://img.shields.io/badge/HTML5-Structure-f6d5c8?style=for-the-badge&logo=html5&logoColor=9b4d3b" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-Design-cfe6f5?style=for-the-badge&logo=css3&logoColor=2f6f96" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-Interaction-f9edb7?style=for-the-badge&logo=javascript&logoColor=756512" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-Programming-d9d3f5?style=for-the-badge&logo=python&logoColor=4b438f" alt="Python" />
+</div>
