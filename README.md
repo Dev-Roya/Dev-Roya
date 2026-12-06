@@ -110,6 +110,12 @@ I am building my foundation in Information Technology while learning how thought
 
 <div align="center"><img src="https://img.shields.io/badge/Keep%20learning-9A83C7?style=for-the-badge" alt="Keep learning" /> <img src="https://img.shields.io/badge/Keep%20building-79649B?style=for-the-badge" alt="Keep building" /> <img src="https://img.shields.io/badge/Keep%20being%20curious-5C4B7A?style=for-the-badge" alt="Keep being curious" /></div>
 
+## ✦ Flutter Mark
+
+<div align="center"><img src="assets/flutter-dart-icon.svg" alt="Flutter framework and Dart language" width="360" /></div>
+
+<p align="center"><sub>Flutter is the planned application framework; Dart is the planned programming language for My Uni Diary.</sub></p>
+
 ## ✦ Connect
 
 There is no public email or contact link listed here at this stage. Project updates will appear through the repositories on this profile.
