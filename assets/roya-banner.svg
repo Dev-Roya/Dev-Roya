@@ -22,7 +22,17 @@
     <circle cx="92" cy="72" r="3"/><circle cx="168" cy="112" r="2"/><circle cx="930" cy="112" r="3"/><circle cx="1000" cy="185" r="2"/><circle cx="1130" cy="122" r="3"/>
   </g>
   <g transform="translate(86 78)">
-    <rect width="82" height="82" rx="24" fill="#f1d8ea" fill-opacity=".18" stroke="#f1d8ea" stroke-opacity=".5"/>
+    <rect width="82" height="82" rx="24" fill="#f1d8ea" fill-opacity=".18" stroke="#f1d8ea" stroke-opacity=".5">
+      <animate attributeName="stroke-opacity" values=".35;.8;.35" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="fill-opacity" values=".12;.25;.12" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="41" cy="41" r="29" fill="none" stroke="#e8e7ff" stroke-opacity=".42" stroke-width="2" stroke-dasharray="5 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 41 41" to="360 41 41" dur="8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="41" cy="12" r="3" fill="#ffffff">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M0 0 A29 29 0 1 1 0 58 A29 29 0 1 1 0 0"/>
+      <animate attributeName="opacity" values=".25;1;.25" dur="2s" repeatCount="indefinite"/>
+    </circle>
     <text x="41" y="57" text-anchor="middle" font-family="Arial, sans-serif" font-size="43" font-weight="700" fill="#fff">R</text>
   </g>
   <text x="86" y="218" font-family="Arial, sans-serif" font-size="58" font-weight="700" fill="#fff">Roya</text>
