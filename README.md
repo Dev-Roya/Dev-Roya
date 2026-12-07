@@ -29,21 +29,21 @@ My main interests are **web development** and **mobile application development**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>◈ Web Experiences</h3>
+      <img src="./assets/profile-stickers/web.svg" width="58" alt="Web experiences animated sticker" /><br /><h3>◈ Web Experiences</h3>
       Responsive pages, educational interfaces, interactive components, and simple user flows.
     </td>
     <td width="50%" valign="top">
-      <h3>⌁ Mobile Ideas</h3>
+      <img src="./assets/profile-stickers/mobile.svg" width="58" alt="Mobile ideas animated sticker" /><br /><h3>⌁ Mobile Ideas</h3>
       Exploring mobile application concepts with a focus on useful features and approachable design.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>✦ Learning Tools</h3>
+      <img src="./assets/profile-stickers/learning.svg" width="58" alt="Learning tools animated sticker" /><br /><h3>✦ Learning Tools</h3>
       Small projects that make technical or scientific topics easier to explore.
     </td>
     <td width="50%" valign="top">
-      <h3>♡ Visual Details</h3>
+      <img src="./assets/profile-stickers/visual.svg" width="58" alt="Visual details animated sticker" /><br /><h3>♡ Visual Details</h3>
       Soft palettes, friendly icons, clear cards, and interfaces that feel easy to use.
     </td>
   </tr>
