@@ -21,13 +21,13 @@
   <path id="royaProfileWave" d="M0 285 C180 215 275 345 450 270 S740 210 900 290 S1080 350 1200 265" fill="none" stroke="#dce9ff" stroke-opacity=".62" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 14">
     <animate attributeName="stroke-dashoffset" from="0" to="-180" dur="4s" repeatCount="indefinite"/>
   </path>
-  <g>
+  <g transform="translate(0 285)">
     <circle r="7" fill="#ffffff">
-      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto"><mpath href="#royaProfileWave"/></animateMotion>
+      <animateMotion dur="10s" repeatCount="indefinite" rotate="auto" path="M0 0 C180 -70 275 60 450 -15 S740 -75 900 5 S1080 65 1200 -20"/>
       <animate attributeName="r" values="5;9;5" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <circle r="5" fill="#f1d8ea"><animateMotion dur="10s" begin="-3.3s" repeatCount="indefinite" rotate="auto"><mpath href="#royaProfileWave"/></animateMotion></circle>
-    <circle r="5" fill="#9fdbe4"><animateMotion dur="10s" begin="-6.6s" repeatCount="indefinite" rotate="auto"><mpath href="#royaProfileWave"/></animateMotion></circle>
+    <circle r="5" fill="#f1d8ea"><animateMotion dur="10s" begin="-3.3s" repeatCount="indefinite" rotate="auto" path="M0 0 C180 -70 275 60 450 -15 S740 -75 900 5 S1080 65 1200 -20"/></circle>
+    <circle r="5" fill="#9fdbe4"><animateMotion dur="10s" begin="-6.6s" repeatCount="indefinite" rotate="auto" path="M0 0 C180 -70 275 60 450 -15 S740 -75 900 5 S1080 65 1200 -20"/></circle>
   </g>
   <g fill="#fff" opacity=".72">
     <circle cx="92" cy="72" r="3"/><circle cx="168" cy="112" r="2"/><circle cx="930" cy="112" r="3"/><circle cx="1000" cy="185" r="2"/><circle cx="1130" cy="122" r="3"/>
