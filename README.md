@@ -16,6 +16,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=20&duration=3200&pause=900&color=7C6CF2&center=true&vCenter=true&width=700&lines=Hello%2C+I'm+Roya+%E2%9C%A8;Information+Technology+Student;Web+Development+%7C+Mobile+Applications;Learning%2C+building%2C+and+creating+with+purpose" alt="Animated introduction" />
 </div>
 
+<div align="center"><img src="./assets/roya-constellation.svg" alt="ROYA orbit system" width="100%" /></div>
+
 ## ✦ About Me
 
 I am **Roya**, an Information Technology student interested in creating clear, useful, and friendly digital experiences.
