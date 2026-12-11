@@ -49,7 +49,7 @@ My main interests are **web development** and **mobile application development**
       Small projects that make technical or scientific topics easier to explore.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/profile-stickers/visual.svg" width="58" alt="Visual details animated sticker" /><br /><h3>♡ Visual Details</h3>
+      <img src="./assets/profile-stickers/visual.svg" width="58" alt="Visual details animated sticker" /><br /><h3>◈ Visual Details</h3>
       Soft palettes, friendly icons, clear cards, and interfaces that feel easy to use.
     </td>
   </tr>
