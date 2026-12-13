@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/roya-banner.gif?v=5" alt="Roya — Information Technology Student" width="100%" />
+  <img src="./assets/roya-banner.gif?v=6" alt="Roya — Information Technology Student" width="100%" />
 
   <br />
 
