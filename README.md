@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-redesigned.gif" alt="Roya — Information Technology Student" width="100%" />
+  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-orbit.gif" alt="Roya — Information Technology Student" width="100%" />
 
   <br />
 
