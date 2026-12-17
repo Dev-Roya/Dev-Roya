@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-mountain-smooth.gif?v=smooth-48-frames" alt="Roya — Information Technology Student, purple mountain path banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-mountain-slow50.gif?v=50-percent-speed" alt="Roya — Information Technology Student, purple mountain path banner" width="100%" />
 
   <br />
 
