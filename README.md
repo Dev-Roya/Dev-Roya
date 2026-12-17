@@ -1,5 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-mountain-v2.gif" alt="Roya — Information Technology Student, purple mountain path banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Dev-Roya/Dev-Roya/main/assets/roya-banner-mountain-v2-slow.gif" alt="Roya — Information Technology Student, purple mountain path banner" width="100%" />
+
+  <br />
+
+  <a href="https://github.com/Dev-Roya/Dev-Roya" title="Profile views">
+    <img src="https://komarev.com/ghpvc/?username=Dev-Roya&label=Profile%20views&color=7c6cf2&style=for-the-badge" alt="Profile views counter" />
+  </a>
 
   <br />
 
